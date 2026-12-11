@@ -1,0 +1,44 @@
+{
+ "intro": "Encontre os melhores profissionais de jardinagem em Curitiba de forma rápida, prática e sem nenhum custo. Conectamos você a especialistas locais prontos para cuidar da sua área verde com orçamentos personalizados.",
+ "servicos": {
+  "Corte de grama": "Mantenha o seu gramado sempre aparado, saudável e com visual impecável em qualquer época do ano. Profissionais da região utilizam equipamentos adequados para garantir cortes uniformes e a destinação correta dos resíduos.",
+  "Poda de árvores e arbustos": "A poda correta previne acidentes com fiação ou galhos secos e estimula o crescimento saudável da vegetação. Conecte-se com especialistas preparados para executar podas de contenção, limpeza e estética.",
+  "Paisagismo": "Transforme quintais, condomínios ou áreas comerciais com projetos pensados especialmente para o clima de Curitiba. Profissionais parceiros criam arranjos harmônicos que combinam estética, funcionalidade e valorização do seu imóvel.",
+  "Manutenção de jardim": "Preserve a beleza e a saúde das suas plantas com serviços periódicos de adubação, controle de pragas e tratos culturais. Esse cuidado contínuo evita o desgaste do espaço verde e economiza tempo na sua rotina.",
+  "Limpeza de terreno": "Elimine mato alto, entulhos e vegetação indesejada para manter seu lote seguro e dentro das normas da cidade. Receba propostas de equipes com maquinário pesado e roçadeiras para uma limpeza rápida e completa.",
+  "Plantio de grama": "Renove o solo e garanta uma cobertura verde densa com variedades adaptadas ao frio e às chuvas da capital paranaense. Os jardineiros cuidam do nivelamento do terreno, adubação prévia e do assentamento correto dos tapetes ou mudas."
+ },
+ "como_funciona": [
+  "Informe quais serviços de jardinagem você precisa e a sua localização em Curitiba.",
+  "Direcionamos o seu pedido para profissionais qualificados e disponíveis no seu bairro ou região.",
+  "Você recebe os orçamentos diretamente dos jardineiros, compara as propostas e escolhe a melhor opção sem pagar nenhuma taxa à plataforma."
+ ],
+ "dicas": [
+  "Opte por tipos de grama resistentes ao frio e às geadas de Curitiba, como a grama Esmeralda ou São Carlos.",
+  "Evite podas drásticas durante os meses de inverno para não prejudicar a recuperação das plantas sensíveis.",
+  "Garanta uma boa drenagem no solo para evitar o acúmulo excessivo de água nas raízes durante as épocas chuvosas.",
+  "Realize a adubação orgânica antes da primavera para fornecer nutrientes essenciais ao rebrote do jardim."
+ ],
+ "faq": [
+  {
+   "p": "Preciso pagar para solicitar orçamentos no site?",
+   "r": "Não, o serviço de conexão e solicitação de orçamentos é totalmente gratuito para quem busca profissionais."
+  },
+  {
+   "p": "O site é uma empresa prestadora de jardinagem em Curitiba?",
+   "r": "Não, somos uma plataforma que conecta clientes a jardineiros e empresas independentes que atuam em Curitiba."
+  },
+  {
+   "p": "Quantas propostas de orçamento eu posso receber?",
+   "r": "Você geralmente recebe o contato de até quatro profissionais disponíveis para atender sua região e avaliar seu projeto."
+  },
+  {
+   "p": "Sou obrigado a fechar contrato com algum jardineiro indicado?",
+   "r": "Não, o recebimento de orçamentos é sem compromisso e você só contrata se achar a proposta vantajosa."
+  },
+  {
+   "p": "Como é definido o preço dos serviços de jardinagem em Curitiba?",
+   "r": "O valor é estipulado diretamente pelo profissional escolhido, considerando o tamanho da área, tipo de serviço e materiais necessários."
+  }
+ ]
+}

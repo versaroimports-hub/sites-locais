@@ -1,0 +1,33 @@
+{
+  "base_url": "https://versaroimports-hub.github.io/sites-locais",
+  "whatsapp": "5541995196302",
+  "sites": [
+    {
+      "slug": "desentupidora-curitiba",
+      "nicho": "desentupidora",
+      "titulo": "Desentupidora em Curitiba",
+      "cidade": "Curitiba",
+      "bairros": ["Centro", "Boqueirão", "Cidade Industrial", "Portão", "Água Verde", "Pinheirinho", "Sítio Cercado", "Cajuru", "Bacacheri", "Santa Felicidade"],
+      "servicos": ["Desentupimento de pia", "Desentupimento de vaso sanitário", "Desentupimento de ralo", "Limpeza de caixa de gordura", "Hidrojateamento", "Desentupimento de esgoto"],
+      "cor": "#0b6bcb"
+    },
+    {
+      "slug": "encanador-curitiba",
+      "nicho": "encanador",
+      "titulo": "Encanador em Curitiba",
+      "cidade": "Curitiba",
+      "bairros": ["Centro", "Batel", "Água Verde", "Portão", "Bigorrilho", "Cabral", "Boa Vista", "Xaxim", "Hauer", "Tatuquara"],
+      "servicos": ["Caça vazamento", "Conserto de cano", "Troca de registro e torneira", "Instalação de aquecedor", "Reparo de caixa d'água", "Instalação hidráulica"],
+      "cor": "#0e7c66"
+    },
+    {
+      "slug": "jardinagem-curitiba",
+      "nicho": "jardinagem",
+      "titulo": "Jardinagem em Curitiba",
+      "cidade": "Curitiba",
+      "bairros": ["Santa Felicidade", "Mercês", "Bom Retiro", "Ahú", "Jardim Social", "Uberaba", "Campo Comprido", "Mossunguê", "Orleans", "São Braz"],
+      "servicos": ["Corte de grama", "Poda de árvores e arbustos", "Paisagismo", "Manutenção de jardim", "Limpeza de terreno", "Plantio de grama"],
+      "cor": "#3a7d22"
+    }
+  ]
+}

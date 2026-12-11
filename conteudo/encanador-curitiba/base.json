@@ -1,0 +1,44 @@
+{
+ "intro": "Precisa de um encanador em Curitiba para resolver problemas hidráulicos na sua residência ou empresa com agilidade? Nossa plataforma conecta você gratuitamente a profissionais da região para que você compare propostas e escolha a melhor opção sem pagar nada pela intermediação.",
+ "servicos": {
+  "Caça vazamento": "Localize vazamentos ocultos nas paredes ou pisos sem a necessidade de quebra-quebra desnecessário. O encanador em Curitiba utiliza métodos práticos para identificar o ponto exato da infiltração e conter o desperdício de água.",
+  "Conserto de cano": "Solucione canos furados, rachados ou rompidos antes que causem infiltrações graves e danos à sua estrutura. O profissional realiza o reparo ou a substituição do trecho danificado com as conexões adequadas.",
+  "Troca de registro e torneira": "Elimine pingadeiras constantes e garanta o fechamento correto do fluxo de água no seu imóvel. Encontre profissionais para substituir ou reparar registros de pressão, gaveta e torneiras de qualquer modelo.",
+  "Instalação de aquecedor": "Garanta água quente nos banheiros e cozinhas com uma instalação hidráulica segura de aquecedores a gás ou elétricos. O serviço assegura a correta vedação e dimensionamento da tubulação para o funcionamento ideal.",
+  "Reparo de caixa d'água": "Resolva problemas de boia travada, vazamentos nas conexões ou transbordamentos na caixa d'água com rapidez. Técnicos realizam a manutenção necessária para manter o abastecimento contínuo e seguro do seu imóvel.",
+  "Instalação hidráulica": "Execute projetos completos de tubulação de água fria, água quente e esgoto em reformas ou novas construções. A instalação segue as boas práticas para evitar baixa pressão e futuros entupimentos na rede."
+ },
+ "como_funciona": [
+  "Descreva o problema hidráulico que precisa resolver e informe o seu bairro em Curitiba.",
+  "Compartilhamos sua solicitação com encanadores autônomos e prestadores de serviço disponíveis na sua região.",
+  "Receba os contatos diretamente dos profissionais, negocie os detalhes e contrate sem pagar nenhuma taxa à plataforma."
+ ],
+ "dicas": [
+  "Feche o registro geral imediatamente ao notar qualquer vazamento contínuo para evitar infiltrações e desperdício.",
+  "Acompanhe o hidrômetro com todas as torneiras fechadas para conferir se há vazamentos ocultos no imóvel.",
+  "Evite descartar óleo de cozinha, borra de café ou restos de comida nas pias para prevenir obstruções nos canos.",
+  "Verifique a planta hidráulica do imóvel antes de furar paredes para instalar prateleiras ou suportes."
+ ],
+ "faq": [
+  {
+   "p": "O serviço de solicitação de orçamento tem algum custo?",
+   "r": "Não, o uso da plataforma é 100% gratuito para o cliente solicitar orçamentos."
+  },
+  {
+   "p": "Como encontro um encanador em Curitiba próximo ao meu bairro?",
+   "r": "Basta informar sua localização no formulário para que profissionais da sua região recebam o pedido."
+  },
+  {
+   "p": "Este site é uma empresa de encanamento?",
+   "r": "Não, somos uma plataforma que conecta clientes que precisam de reparos a encanadores independentes."
+  },
+  {
+   "p": "Em quanto tempo os encanadores entram em contato?",
+   "r": "Normalmente os contatos ocorrem poucas horas após o envio da solicitação, dependendo da disponibilidade local."
+  },
+  {
+   "p": "Sou obrigado a contratar o profissional que me passar o orçamento?",
+   "r": "Não, você avalia as propostas recebidas livremente e só fecha o serviço se concordar com as condições."
+  }
+ ]
+}

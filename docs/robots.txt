@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://versaroimports-hub.github.io/sites-locais/sitemap.xml

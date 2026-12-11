@@ -1,0 +1,44 @@
+{
+ "intro": "Precisa encontrar uma desentupidora em Curitiba de forma rápida, eficiente e sem custos de intermediação? Conectamos o seu pedido diretamente aos profissionais autônomos e empresas da sua região para resolver qualquer problema de entupimento com agilidade.",
+ "servicos": {
+  "Desentupimento de pia": "Elimina bloqueios causados pelo acúmulo de gordura e restos de comida na tubulação da cozinha ou banheiro. O procedimento restabelece a vazão natural da água sem danificar os sifões e canos existentes.",
+  "Desentupimento de vaso sanitário": "Soluciona a obstrução do fluxo causada por papéis, dejetos ou objetos acidentais no vaso sanitário. O atendimento é feito com equipamentos adequados para evitar avarias na louça e refluxos indesejados.",
+  "Desentupimento de ralo": "Remove detritos acumulados como cabelos, sabonete e poeira que impedem o escoamento em banheiros, garagens e quintais. A limpeza profunda elimina o mau cheiro e reduz o risco de retorno de insetos pela rede pluvial ou sanitária.",
+  "Limpeza de caixa de gordura": "Realiza a raspagem, desobstrução e remoção de crostas de gordura que impedem o funcionamento correto do sistema hidráulico. A manutenção regular previne o transbordamento e odores desagradáveis no imóvel.",
+  "Hidrojateamento": "Utiliza jatos de água pressurizada para desincrustar tubulações com acúmulo severo de resíduos sem danificar a estrutura interna. É a solução mais indicada para redes coletoras prediais, industriais ou condutos de grande porte.",
+  "Desentupimento de esgoto": "Atua diretamente na rede principal para desbloquear ramais obstruídos por raízes, terra ou acúmulo crônico de dejetos. Restaura a circulação da rede geral e evita contaminações e infiltrações no imóvel."
+ },
+ "como_funciona": [
+  "Preencha o formulário informando o tipo de entupimento e a sua localização em Curitiba.",
+  "Seus dados são repassados a especialistas disponíveis na região para que analisem o chamado.",
+  "Você recebe os orçamentos sem compromisso e escolhe a melhor opção para o seu bolso."
+ ],
+ "dicas": [
+  "Nunca descarte óleo de cozinha ou pó de café na cuba da pia.",
+  "Instale grelhas de proteção nos ralos para reter fios de cabelo e sólidos.",
+  "Não use o vaso sanitário como lixeira para lenços umedecidos, algodão ou embalagens.",
+  "Realize a inspeção da caixa de gordura pelo menos duas vezes ao ano para evitar transbordamentos."
+ ],
+ "faq": [
+  {
+   "p": "Quanto custa o serviço de uma desentupidora em Curitiba?",
+   "r": "O valor varia conforme a gravidade da obstrução, a extensão da tubulação e o maquinário necessário, sendo orçado diretamente pelo profissional."
+  },
+  {
+   "p": "Preciso pagar alguma coisa para solicitar os orçamentos pelo site?",
+   "r": "Não, nossa plataforma é totalmente gratuita para quem solicita o serviço."
+  },
+  {
+   "p": "Este site é uma empresa executora de desentupimento?",
+   "r": "Não, nós apenas intermediamos o contato gratuito entre clientes que precisam de auxílio e os profissionais locais que realizam o serviço."
+  },
+  {
+   "p": "Há atendimento para casos emergenciais?",
+   "r": "Sim, conectamos você a profissionais que prestam socorro rápido conforme a disponibilidade para a sua região."
+  },
+  {
+   "p": "Quais regiões de Curitiba são atendidas?",
+   "r": "A plataforma repassa chamados para prestadores que atuam em todos os bairros de Curitiba e cidades vizinhas da região metropolitana."
+  }
+ ]
+}
